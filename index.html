@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="\style.css">
+</head>
+<body>
+    <h1>Form By Nishika Jain</h1>
+    <h4>Fill correct details in it</h4>
+    <hr><hr>
+    <form action="/action.php">
+        <div id="name"><input  type="text" placeholder="Enter Your Name"></div><br>
+        <div id="age"><input type="text" placeholder="Enter Your Age"></div><br>
+        <div id="email"><input type="text" placeholder="Enter Your email id"></div><br>
+        <div id="status">
+        <p>YOUR CURRENT STATUS:</p>
+        <input type="radio" value="IN SCHOOL" name="Class">IN SCHOOL <br>
+        <input type="radio" value="IN COLLEGE" name="Class">IN COLLEGE
+        </div>
+        <br><hr>
+        <div class="City">
+        <p>Select Your City:-</p>
+        <select name="city" id="city">
+            <option value="Delhi"> Delhi </option>
+            <option value="Mumbai"> Mumbai </option>
+            <option value="Banglore"> Banglore </option>
+        </select>
+        </div>
+        <p>Select Mode of Income:- </p>
+        <select id="incomeMode" required>
+        <option value="" disabled selected>Select Mode of Income</option>
+        <option value="Salary">Salary</option>
+        <option value="Business">Business</option>
+        <option value="Gift">Gift</option>
+        <option value="Scholarship">Scholarship</option>
+        <option value="Other">Other</option>
+        </select>
+        <br><hr>
+        <div class="interest">
+        <p>Your interest is in which field:</p>
+        <label>
+            <input type ="checkbox" value="Robotics" name="interest" id="101">Robotics
+        </label><br>
+        <label>
+            <input type ="checkbox" value="Cyber Security" name="interest" id="102">Cyber Security
+        </label><br> 
+        <label>
+            <input type ="checkbox" value="AiMl" name="interest" id="103">AiMl
+        </label><br> 
+        <label>
+            <input type ="checkbox" value="Timepass krne mein" name="interest" id="104">Timepass krne mein
+        </label><br> 
+        <label>
+            <input type ="checkbox" value="In sleeping" name="interest" id="105">In sleeping
+        </label><br> 
+        <label>
+            <input type ="checkbox" value="Listening Music" name="interest" id="105">Listening Music
+        </label><br> 
+        <label>
+            <input type ="checkbox" value="Dancing" name="interest" id="105">Dancing
+        </label><br> 
+        <label>
+        <input type="radio" value="None of the above" name="interest" id="106">None of the above
+        </label><br>
+        <p>If you select none of the above then don't forget to write your interset below --> </p>
+        <input type="text" placeholder="Any other interest">
+        </div><br><hr><hr>
+        <textarea name="feedback" id="feedback" placeholder="Please give your feedback!!" rows="5" cols="50"></textarea>
+        <p style="text-align: center; 
+        background-color: white; 
+        border-radius: 5px; 
+        margin-left: 4.5px; 
+        margin-right: 4.5px;">!!!!!!!!END!!!!!!!!!!!</p>
+        <br>
+        <input type="submit" value="submit">
+
+    </form>
+</body>
+</html>
